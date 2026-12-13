@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Move your data · getbased</title>
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <meta name="theme-color" content="#0a0a12" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <script src="/js/theme-bootstrap.js"></script>
+  <link rel="stylesheet" href="/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/css/data-protection.css">
+  <link rel="stylesheet" href="/css/settings.css">
+  <link rel="stylesheet" href="/css/hosted-transition.css">
+  <meta data-extra-themes-stylesheet-anchor>
+  <script src="/js/extra-theme-bootstrap.js"></script>
+  <style data-sunset-mode>
+    :root[data-sunset-mode="on"] {
+      color-scheme: dark;
+      --bg-primary: #0b0201;
+      --bg-secondary: #150503;
+      --bg-card: #21100a;
+      --bg-hover: #31170d;
+      --border: #663014;
+      --text-primary: #ffe8bb;
+      --text-secondary: #f7b46a;
+      --text-muted: #c9793f;
+      --accent: #ffb000;
+      --accent-light: #ffd166;
+      --on-accent: #180500;
+      --accent-fill: rgba(255, 176, 0, 0.16);
+      --accent-gradient: linear-gradient(135deg, #ff5a2e 0%, #ffb000 58%, #ffd166 100%);
+      --green: #ffd166;
+      --green-bg: rgba(255, 209, 102, 0.13);
+      --red: #ff5a2e;
+      --on-danger: #180500;
+      --danger-ink: var(--red);
+      --success-ink: var(--green);
+      --warning-ink: var(--yellow);
+      --red-bg: rgba(255, 90, 46, 0.16);
+      --yellow: #ffb000;
+      --yellow-bg: rgba(255, 176, 0, 0.14);
+      --select-surface: var(--bg-primary);
+      --select-popup-surface: var(--bg-primary);
+    }
+    :root[data-sunset-mode="on"] body {
+      background:
+        radial-gradient(75% 55% at 50% 0%, rgba(255, 90, 46, 0.16), transparent 62%),
+        linear-gradient(180deg, #150503 0%, #0b0201 72%);
+      color: var(--text-primary);
+    }
+    :root[data-sunset-mode="on"] body::before { display: none !important; }
+    :root[data-sunset-mode="on"] select { color-scheme: dark; }
+  </style>
+  <script src="/version.js"></script>
+  <script type="module" src="/js/migration-entry.js"></script>
+</head>
+<body class="mig-body">
+  <div id="migration-root" data-protection-view="migration">
+    <div class="mig-loading">Loading migration tools…</div>
+  </div>
+  <noscript>
+    <div class="mig-loading">Enable JavaScript to move or recover the data saved in this browser. Do not clear this website's data.</div>
+  </noscript>
+</body>
+</html>

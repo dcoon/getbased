@@ -1,0 +1,1024 @@
+[
+  {
+    "_meta": {
+      "schemaVersion": 2,
+      "verifiedOn": "2026-12-12",
+      "scope": "Conservative primary-study evidence matched to tracked supplements and medications.",
+      "inclusionRule": "Every displayed statement must be directly supported by its cited primary study and must disclose the study model, exposure context, and main limitation.",
+      "legacyAudit": "The previous 114-entry catalog was retired after an end-to-end PMID audit found review citations, unrelated papers, over-broad claims, and model-to-human extrapolation. Entries return only after claim-level verification."
+    }
+  },
+  {
+    "name": "Sertraline",
+    "aliases": ["sertraline", "zoloft", "lustral"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "sertraline-39586906",
+        "direction": "adverse",
+        "summary": "Muscle biopsies from 11 adults who developed weakness and lipid-storage myopathy while taking sertraline showed respiratory-chain deficiency.",
+        "studyType": "human_observational",
+        "studyLabel": "Human case series",
+        "model": "11 adults with muscle weakness and lipid-storage myopathy during sertraline treatment",
+        "exposure": "Prescribed treatment; dose and duration are not reported in the PubMed abstract.",
+        "limitations": "A selected case series can show an association, but not frequency, causality, or risk at this user's dose.",
+        "pmid": 39586906,
+        "title": "Lipid storage myopathy associated with sertraline treatment is an acquired mitochondrial disorder with respiratory chain deficiency."
+      }
+    ]
+  },
+  {
+    "name": "Linezolid",
+    "aliases": ["linezolid", "zyvox", "zyvoxid"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "linezolid-17194826",
+        "direction": "adverse",
+        "summary": "Five patients with linezolid-related hyperlactatemia had markedly reduced mitochondrial COX-II protein and COX activity; most abnormalities returned toward control after withdrawal and recovery.",
+        "studyType": "human_observational",
+        "studyLabel": "Human withdrawal study",
+        "model": "Peripheral blood mononuclear cells from 5 patients during hyperlactatemia and after recovery",
+        "exposure": "Long-term linezolid treatment followed by withdrawal.",
+        "limitations": "Only patients who developed hyperlactatemia were studied; this does not estimate risk for all users.",
+        "pmid": 17194826,
+        "title": "Reversible inhibition of mitochondrial protein synthesis during linezolid-related hyperlactatemia."
+      }
+    ]
+  },
+  {
+    "name": "Doxycycline",
+    "aliases": ["doxycycline", "vibramycin", "doryx"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "doxycycline-33921053",
+        "direction": "adverse",
+        "summary": "Doxycycline produced a mitonuclear protein imbalance, reduced maximal respiration, and fragmented mitochondria across cardiac cell and animal models.",
+        "studyType": "translational_preclinical",
+        "studyLabel": "Multi-model preclinical",
+        "model": "H9C2 cells, adult rat cardiomyocytes, Drosophila, and mice",
+        "exposure": "Experimental cell and animal exposures; equivalence to routine human dosing was not established.",
+        "limitations": "No treated-human mitochondrial or clinical outcome was measured in this study.",
+        "pmid": 33921053,
+        "title": "The Antibiotic Doxycycline Impairs Cardiac Mitochondrial and Contractile Function."
+      }
+    ]
+  },
+  {
+    "name": "Amiodarone",
+    "aliases": ["amiodarone", "cordarone", "pacerone"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "amiodarone-34769217",
+        "direction": "adverse",
+        "summary": "Amiodarone and its metabolite concentration-dependently impaired complex I- and II-supported respiration in human blood cells and a liver-derived cell line.",
+        "studyType": "human_cells",
+        "studyLabel": "Human cells / ex vivo",
+        "model": "Human platelets, peripheral blood mononuclear cells, and HepG2 cells",
+        "exposure": "Acute concentration-response experiments outside the body.",
+        "limitations": "Direct mitochondrial inhibition in cells does not quantify clinical risk at a prescribed dose.",
+        "pmid": 34769217,
+        "title": "Cell-Permeable Succinate Rescues Mitochondrial Respiration in Cellular Models of Amiodarone Toxicity."
+      }
+    ]
+  },
+  {
+    "name": "Doxorubicin",
+    "aliases": ["doxorubicin", "adriamycin", "rubex"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "doxorubicin-39921259",
+        "direction": "adverse",
+        "summary": "Doxorubicin opened the mitochondrial permeability transition pore and caused mtDNA leakage in cardiomyocyte models; lower mitochondrial copy number increased susceptibility.",
+        "studyType": "translational_preclinical",
+        "studyLabel": "Human cells + animal",
+        "model": "Patient PBMC correlation, isogenic human iPSC cardiomyocytes, and mice",
+        "exposure": "Anthracycline-treated patients were correlated with biomarkers; causal tests used cell and mouse models.",
+        "limitations": "The mechanistic experiments do not predict an individual patient's cardiotoxicity or safe dose.",
+        "pmid": 39921259,
+        "title": "Mitochondrial Amount Determines Doxorubicin-Induced Cardiotoxicity in Cardiomyocytes."
+      }
+    ]
+  },
+  {
+    "name": "Haloperidol",
+    "aliases": ["haloperidol", "haldol"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "haloperidol-10221760",
+        "direction": "adverse",
+        "summary": "Haloperidol caused time- and concentration-dependent complex I inhibition associated with thiol oxidation in incubated mouse brain slices.",
+        "studyType": "isolated_tissue",
+        "studyLabel": "Isolated animal tissue",
+        "model": "Mouse brain slices incubated with haloperidol; isolated mitochondria used for reversal tests",
+        "exposure": "In-vitro tissue exposure, including 10 nM haloperidol.",
+        "limitations": "An isolated-tissue mechanism is not evidence of clinical mitochondrial injury at a prescribed dose.",
+        "pmid": 10221760,
+        "title": "Inhibition of mitochondrial complex I by haloperidol: the role of thiol oxidation."
+      }
+    ]
+  },
+  {
+    "name": "Methylphenidate",
+    "aliases": ["methylphenidate", "ritalin", "concerta"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "methylphenidate-19777344",
+        "direction": "adverse",
+        "summary": "Acute and 28-day methylphenidate administration inhibited respiratory-chain complex activities in several brain regions of adult rats.",
+        "studyType": "animal_in_vivo",
+        "studyLabel": "Animal study",
+        "model": "Adult rats after acute or once-daily administration for 28 days",
+        "exposure": "Injected animal dosing; human exposure equivalence was not established in the abstract.",
+        "limitations": "Rat brain enzyme activity cannot establish cognitive, neurological, or mitochondrial harm in treated people.",
+        "pmid": 19777344,
+        "title": "Inhibition of mitochondrial respiratory chain in the brain of adult rats after acute and chronic administration of methylphenidate."
+      }
+    ]
+  },
+  {
+    "name": "Simvastatin",
+    "aliases": ["simvastatin", "zocor"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "simvastatin-23287371",
+        "direction": "adverse",
+        "scopeLabel": "Cross-sectional muscle biopsy",
+        "summary": "Skeletal-muscle biopsies from simvastatin-treated adults showed lower muscle CoQ10 content and reduced maximal mitochondrial oxidative-phosphorylation capacity compared with matched controls.",
+        "studyType": "human_observational",
+        "studyLabel": "Human biopsy study",
+        "model": "10 simvastatin-treated patients compared with 9 matched control adults",
+        "exposure": "Chronic prescribed simvastatin therapy in clinical care.",
+        "limitations": "Small cross-sectional comparison without pre-statin biopsies; it cannot prove causality or quantify risk at an individual user's dose.",
+        "pmid": 23287371,
+        "title": "Simvastatin effects on skeletal muscle: relation to decreased mitochondrial function and glucose intolerance."
+      }
+    ]
+  },
+  {
+    "name": "Atorvastatin",
+    "aliases": ["atorvastatin", "lipitor"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "atorvastatin-26331605",
+        "direction": "adverse",
+        "scopeLabel": "Statin lactones / myopathy biopsies",
+        "summary": "Statin lactones including atorvastatin lactone inhibited mitochondrial complex III at the Qo site in muscle cells, and biopsies from patients with statin-induced myopathy showed roughly 18% lower complex III activity.",
+        "studyType": "translational_preclinical",
+        "studyLabel": "Human biopsies + cells",
+        "model": "Skeletal-muscle myoblasts treated with statin lactones and muscle biopsies from patients with statin-induced myopathy",
+        "exposure": "Experimental lactone concentrations in cells; prescribed statins in symptomatic myopathy patients.",
+        "limitations": "Biopsy findings come from patients who already developed myopathy; this does not estimate incidence or imply mitochondrial injury in asymptomatic statin users.",
+        "pmid": 26331605,
+        "title": "Statin-Induced Myopathy Is Associated with Mitochondrial Complex III Inhibition."
+      }
+    ]
+  },
+  {
+    "name": "Metformin",
+    "aliases": ["metformin", "glucophage"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "metformin-30548390",
+        "direction": "adverse",
+        "scopeLabel": "With aerobic exercise training",
+        "summary": "In a 12-week randomized trial during aerobic exercise training, metformin abrogated exercise-induced increases in skeletal-muscle mitochondrial respiration and attenuated cardiorespiratory fitness and insulin-sensitivity gains.",
+        "studyType": "human_trial",
+        "studyLabel": "Human RCT",
+        "model": "53 older adults randomized to metformin (n=27) or placebo (n=26) during 12 weeks of supervised aerobic training",
+        "exposure": "Oral metformin administered during 12 weeks of aerobic exercise training.",
+        "limitations": "Specifically evaluates exercise-training adaptations in older adults without diabetes; it does not outweigh metformin's established clinical benefits in prescribed indications.",
+        "pmid": 30548390,
+        "title": "Metformin inhibits mitochondrial adaptations to aerobic exercise training in older adults."
+      },
+      {
+        "id": "metformin-39693440",
+        "direction": "mechanism",
+        "scopeLabel": "Glucose-lowering mechanism",
+        "summary": "In transgenic mice, acute oral metformin's glucose-lowering effect was attenuated when mitochondrial complex I inhibition was genetically bypassed.",
+        "studyType": "animal_in_vivo",
+        "studyLabel": "Animal mechanism study",
+        "model": "Transgenic and control mice under standard-chow and high-fat-diet conditions",
+        "exposure": "Acute oral metformin administration.",
+        "limitations": "This supports a drug mechanism in mice; it does not show mitochondrial injury or settle every metformin mechanism in humans.",
+        "pmid": 39693440,
+        "title": "Metformin targets mitochondrial complex I to lower blood glucose levels."
+      }
+    ]
+  },
+  {
+    "name": "Berberine",
+    "aliases": ["berberine", "berberine hcl", "dihydroberberine"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "berberine-18285556",
+        "direction": "mechanism",
+        "summary": "Berberine dose-dependently inhibited respiration through complex I in muscle cells and isolated muscle mitochondria, alongside AMPK activation.",
+        "studyType": "translational_preclinical",
+        "studyLabel": "Cells + animal",
+        "model": "L6 myotubes, isolated muscle mitochondria, and high-fat-fed rodents",
+        "exposure": "Cell and isolated-mitochondria concentration responses; rodent efficacy used a more bioavailable derivative.",
+        "limitations": "The study does not establish mitochondrial harm, benefit, or equivalent exposure from a person's supplement dose.",
+        "pmid": 18285556,
+        "title": "Berberine and its more biologically available derivative, dihydroberberine, inhibit mitochondrial respiratory complex I: a mechanism for the action of berberine to activate AMP-activated protein kinase and improve insulin action."
+      }
+    ]
+  },
+  {
+    "name": "GlyNAC",
+    "aliases": ["glynac", "glycine nac", "glycine n acetylcysteine", "glycine and n acetylcysteine"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "glynac-35975308",
+        "direction": "beneficial",
+        "summary": "A 16-week randomized trial in older adults reported improvements in measured mitochondrial fatty-acid oxidation with combined glycine plus N-acetylcysteine.",
+        "studyType": "human_trial",
+        "studyLabel": "Small human RCT",
+        "model": "24 older adults randomized to GlyNAC or alanine placebo, plus a young-adult reference group",
+        "exposure": "Combined glycine and N-acetylcysteine for 16 weeks.",
+        "limitations": "Small, specific population and combination intervention; effects cannot be assigned to glycine or NAC alone.",
+        "pmid": 35975308,
+        "title": "Supplementing Glycine and N-Acetylcysteine (GlyNAC) in Older Adults Improves Glutathione Deficiency, Oxidative Stress, Mitochondrial Dysfunction, Inflammation, Physical Function, and Aging Hallmarks: A Randomized Clinical Trial."
+      }
+    ]
+  },
+  {
+    "name": "Urolithin A",
+    "aliases": ["urolithin a", "mitopure"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "urolithin-a-41174221",
+        "direction": "beneficial",
+        "scopeLabel": "Immune cells (4 weeks)",
+        "summary": "In a randomized trial, urolithin A increased CD8+ T-cell fatty-acid oxidation capacity and secondary measures of mitochondrial biogenesis.",
+        "studyType": "human_trial",
+        "studyLabel": "Human RCT",
+        "model": "50 healthy middle-aged adults randomized to urolithin A or placebo for 4 weeks",
+        "exposure": "1,000 mg urolithin A daily for 4 weeks.",
+        "limitations": "Short study focused on immune-cell biology; it does not establish a broad clinical benefit or apply to every dose and population.",
+        "pmid": 41174221,
+        "title": "Effect of the mitophagy inducer urolithin A on age-related immune decline: a randomized, placebo-controlled trial."
+      },
+      {
+        "id": "urolithin-a-35050355",
+        "direction": "mixed",
+        "scopeLabel": "Older adults (4 months)",
+        "summary": "In older adults, 4 months of urolithin A improved muscle endurance and lowered plasma acylcarnitines, while primary 6-minute walk distance and hand-muscle maximal ATP production did not differ significantly from placebo.",
+        "studyType": "human_trial",
+        "studyLabel": "Human RCT",
+        "model": "66 older adults aged 65 to 90 years randomized to urolithin A or placebo",
+        "exposure": "1,000 mg urolithin A daily for 4 months.",
+        "limitations": "Industry-sponsored trial in older adults where primary walk-distance and ATPmax endpoints were null; secondary endurance and biomarker gains require independent replication.",
+        "pmid": 35050355,
+        "title": "Effect of Urolithin A Supplementation on Muscle Endurance and Mitochondrial Health in Older Adults: A Randomized Clinical Trial."
+      }
+    ]
+  },
+  {
+    "name": "Nicotinamide riboside",
+    "aliases": ["nicotinamide riboside", "niagen", "nr", "nr chloride"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "nicotinamide-riboside-31710095",
+        "direction": "null",
+        "scopeLabel": "Obese men",
+        "summary": "In a randomized trial, nicotinamide riboside did not change skeletal-muscle mitochondrial respiration, mitochondrial protein abundance, fractional area, or network morphology.",
+        "studyType": "human_trial",
+        "studyLabel": "Human RCT",
+        "model": "40 middle-aged, obese, insulin-resistant men randomized to nicotinamide riboside or placebo",
+        "exposure": "1,000 mg nicotinamide riboside twice daily for 12 weeks.",
+        "limitations": "This is a direct human null result in one male metabolic-risk population; it does not exclude effects in other tissues, doses, sexes, or populations.",
+        "pmid": 31710095,
+        "title": "Nicotinamide riboside does not alter mitochondrial respiration, content or morphology in skeletal muscle from obese and insulin-resistant men."
+      }
+    ]
+  },
+  {
+    "name": "Resveratrol",
+    "aliases": ["resveratrol", "trans resveratrol"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "resveratrol-22055504",
+        "direction": "beneficial",
+        "scopeLabel": "Obese men (30 days)",
+        "summary": "In a randomized double-blind crossover trial, 30 days of trans-resveratrol improved skeletal-muscle mitochondrial respiration on fatty-acid-derived substrate and increased AMPK, SIRT1, and PGC-1alpha markers.",
+        "studyType": "human_trial",
+        "studyLabel": "Small crossover RCT",
+        "model": "11 healthy obese men completing 30-day resveratrol and placebo periods",
+        "exposure": "150 mg trans-resveratrol daily for 30 days.",
+        "limitations": "Very small short-term male crossover study; results have been inconsistent across other populations and exercise-training trials.",
+        "pmid": 22055504,
+        "title": "Calorie restriction-like effects of 30 days of resveratrol supplementation on energy metabolism and metabolic profile in obese humans."
+      },
+      {
+        "id": "resveratrol-33934389",
+        "direction": "null",
+        "scopeLabel": "Mitochondrial myopathy",
+        "summary": "A randomized crossover trial found no improvement in exercise outcomes, electron-transport-chain activities, or muscle mitochondrial biomarkers with resveratrol.",
+        "studyType": "human_trial",
+        "studyLabel": "Human crossover RCT",
+        "model": "11 adults with genetically verified mitochondrial myopathy",
+        "exposure": "1,000 mg resveratrol daily for 8 weeks versus placebo, separated by a 4-week washout.",
+        "limitations": "This small disease-specific null trial does not address lower doses, longer use, or people without mitochondrial myopathy.",
+        "pmid": 33934389,
+        "title": "No effect of resveratrol in patients with mitochondrial myopathy: A cross-over randomized controlled trial."
+      }
+    ]
+  },
+  {
+    "name": "Omega-3 (EPA + DHA)",
+    "aliases": ["omega 3", "omega-3", "fish oil", "epa dha", "epa and dha", "eicosapentaenoic acid", "docosahexaenoic acid"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "omega-3-24396061",
+        "direction": "mixed",
+        "scopeLabel": "Human skeletal muscle",
+        "summary": "Twelve weeks of marine omega-3 supplementation remodeled skeletal-muscle mitochondrial membrane phospholipids and increased ADP sensitivity, while maximal respiration did not change and mitochondrial ROS emission capacity rose without oxidative-damage markers.",
+        "studyType": "human_intervention_mechanistic",
+        "studyLabel": "Human muscle study",
+        "model": "18 healthy young men studied with vastus-lateralis biopsies before and after supplementation",
+        "exposure": "2 g EPA plus 1 g DHA daily from fish oil for 12 weeks.",
+        "limitations": "Small uncontrolled pre/post study in healthy young men; membrane remodeling and ADP sensitivity do not prove a clinical or performance benefit.",
+        "pmid": 24396061,
+        "title": "Omega-3 supplementation alters mitochondrial membrane composition and respiration kinetics in human skeletal muscle."
+      },
+      {
+        "id": "omega-3-19703463",
+        "direction": "beneficial",
+        "scopeLabel": "Rat cardiac model",
+        "summary": "Dietary EPA plus DHA changed cardiac mitochondrial phospholipid composition and increased calcium capacity before permeability-transition-pore opening in rats.",
+        "studyType": "animal_in_vivo",
+        "studyLabel": "Animal study",
+        "model": "Sham-operated and myocardial-infarction rats fed EPA plus DHA for 12 weeks",
+        "exposure": "EPA plus DHA supplied as 2.3% of dietary energy for 12 weeks.",
+        "limitations": "A rat cardiac-mitochondria result is not proof of a human clinical benefit from a particular fish-oil product or dose.",
+        "pmid": 19703463,
+        "title": "Dietary omega-3 fatty acids alter cardiac mitochondrial phospholipid composition and delay Ca2+-induced permeability transition."
+      }
+    ]
+  },
+  {
+    "name": "PQQ",
+    "aliases": ["pqq", "pyrroloquinoline quinone", "pyrroloquinoline quinone disodium"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "pqq-32860006",
+        "direction": "beneficial",
+        "summary": "PQQ preserved mitochondrial number and increased PGC-1alpha and TFAM signaling in rotenone-injured Parkinson's disease models.",
+        "studyType": "translational_preclinical",
+        "studyLabel": "Disease-model preclinical",
+        "model": "Rotenone-treated mice and rotenone-injured SH-SY5Y neuroblastoma cells",
+        "exposure": "Injected PQQ at 0.8, 4, or 20 mg/kg/day in mice for 3 weeks, alongside rotenone.",
+        "limitations": "A toxin-induced disease model does not establish mitochondrial or neurological benefit from oral PQQ in healthy people.",
+        "pmid": 32860006,
+        "title": "Pyrroloquinoline quinone promotes mitochondrial biogenesis in rotenone-induced Parkinson's disease model via AMPK activation."
+      }
+    ]
+  },
+  {
+    "name": "Coenzyme Q10",
+    "aliases": ["coenzyme q10", "coq10", "co q10", "coq 10", "ubiquinone", "ubiquinol", "reduced coq10"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "coenzyme-q10-42249931",
+        "direction": "beneficial",
+        "scopeLabel": "Ubiquinol only",
+        "summary": "Ubiquinol improved skeletal-muscle oxidative-phosphorylation coupling efficiency, but did not improve exercise tolerance or oxygen-uptake kinetics.",
+        "studyType": "human_trial",
+        "studyLabel": "Human RCT",
+        "model": "54 healthy, recreationally active men randomized to ubiquinol or placebo",
+        "exposure": "300 mg ubiquinol daily for 6 weeks.",
+        "limitations": "The trial tested the reduced ubiquinol form in active men, was industry match-funded, and found no exercise-performance benefit; it should not be generalized to ubiquinone or other populations.",
+        "pmid": 42249931,
+        "title": "Effect of six weeks ubiquinol supplementation on mitochondrial respiratory function and exercise capacity in healthy males."
+      },
+      {
+        "id": "coenzyme-q10-36139772",
+        "direction": "null",
+        "scopeLabel": "Simvastatin users",
+        "summary": "CoQ10 did not change muscle CoQ10 content, mitochondrial respiratory function, reactive-oxygen-species production, or myalgia in simvastatin users.",
+        "studyType": "human_trial",
+        "studyLabel": "Human RCT",
+        "model": "37 adults taking simvastatin, with or without myalgia, randomized to CoQ10 or placebo",
+        "exposure": "400 mg CoQ10 daily for 8 weeks.",
+        "limitations": "This direct null result is limited to a small simvastatin-treated population and does not negate the separate ubiquinol finding in healthy active men.",
+        "pmid": 36139772,
+        "title": "Coenzyme Q10 Supplementation in Statin Treated Patients: A Double-Blinded Randomized Placebo-Controlled Trial."
+      }
+    ]
+  },
+  {
+    "name": "MitoQ",
+    "aliases": ["mitoq", "mito q", "mitoquinone", "mitoquinol"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "mitoq-32458156",
+        "direction": "mixed",
+        "summary": "MitoQ mildly lowered net mitochondrial hydrogen-peroxide levels during leak respiration and increased muscle catalase, but did not change mitochondrial respiration, density markers, or systemic oxidative-stress markers.",
+        "studyType": "human_intervention_mechanistic",
+        "studyLabel": "Human muscle study",
+        "model": "20 healthy middle-aged men studied before and after MitoQ or CoQ10 supplementation",
+        "exposure": "20 mg MitoQ daily for 6 weeks.",
+        "limitations": "Small male pre/post study without a placebo arm; lower mitochondrial hydrogen peroxide did not translate into improved mitochondrial respiration or systemic oxidative-stress measures.",
+        "pmid": 32458156,
+        "title": "MitoQ and CoQ10 supplementation mildly suppresses skeletal muscle mitochondrial hydrogen peroxide levels without impacting mitochondrial function in middle-aged men."
+      }
+    ]
+  },
+  {
+    "name": "Creatine",
+    "aliases": ["creatine", "creatine monohydrate"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "creatine-11744769",
+        "direction": "mechanism",
+        "summary": "In permeabilized human muscle, creatine increased sensitivity of mitochondrial respiration to ADP while phosphocreatine reduced it; 16 days of supplementation lowered basal leak respiration without changing ADP-stimulated respiration.",
+        "studyType": "human_intervention_mechanistic",
+        "studyLabel": "Human tissue + supplementation",
+        "model": "Permeabilized vastus-lateralis fibers from adults; 8 participants also completed supplementation",
+        "exposure": "A 16-day creatine program; the dose is not reported in the PubMed abstract.",
+        "limitations": "Small uncontrolled supplementation component and ex-vivo respiration measurements; this establishes phosphate-shuttle regulation, not a health or performance benefit.",
+        "pmid": 11744769,
+        "title": "The role of phosphorylcreatine and creatine in the regulation of mitochondrial respiration in human skeletal muscle."
+      }
+    ]
+  },
+  {
+    "name": "L-carnitine",
+    "aliases": ["l carnitine", "l-carnitine", "levocarnitine", "carnitine tartrate", "l carnitine l tartrate"],
+    "excludeAliases": ["acetyl l carnitine", "alcar", "propionyl l carnitine"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "l-carnitine-21224234",
+        "direction": "beneficial",
+        "scopeLabel": "With high carbohydrate intake",
+        "summary": "L-carnitine added to carbohydrate increased muscle carnitine and altered exercise fuel handling, with better matching of glycolytic, pyruvate-dehydrogenase, and mitochondrial flux at high intensity.",
+        "studyType": "human_trial",
+        "studyLabel": "Small human RCT",
+        "model": "14 healthy young men randomized to carbohydrate with or without L-carnitine",
+        "exposure": "2 g L-carnitine L-tartrate plus 80 g carbohydrate twice daily for 24 weeks; control received the same carbohydrate.",
+        "limitations": "Small male study using 160 g/day carbohydrate to drive carnitine uptake; it does not establish the same effect from ordinary L-carnitine use, other forms, or shorter exposure.",
+        "pmid": 21224234,
+        "title": "Chronic oral ingestion of L-carnitine and carbohydrate increases muscle carnitine content and alters muscle fuel metabolism during exercise in humans."
+      }
+    ]
+  },
+  {
+    "name": "Taurine",
+    "aliases": ["taurine"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "taurine-29666206",
+        "direction": "beneficial",
+        "scopeLabel": "MELAS only",
+        "summary": "High-dose taurine increased taurine modification of mitochondrial tRNA in some patients and reduced recurrence of stroke-like episodes in MELAS.",
+        "studyType": "human_trial",
+        "studyLabel": "Open-label phase III",
+        "model": "10 patients with recurrent stroke-like episodes from genetically defined MELAS",
+        "exposure": "9 or 12 g taurine daily for 52 weeks.",
+        "limitations": "Tiny uncontrolled disease-specific trial at very high doses; it does not support mitochondrial or anti-aging benefit in people without MELAS.",
+        "pmid": 29666206,
+        "title": "Taurine supplementation for prevention of stroke-like episodes in MELAS: a multicentre, open-label, 52-week phase III trial."
+      }
+    ]
+  },
+  {
+    "name": "Riboflavin",
+    "aliases": ["riboflavin", "vitamin b2", "vitamin b 2"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "riboflavin-8229067",
+        "direction": "beneficial",
+        "scopeLabel": "Complex I deficiency only",
+        "summary": "During riboflavin treatment, muscle complex I activity normalized in 3 of 4 retested patients with complex I-deficient mitochondrial myopathy, although clinical response was inconsistent.",
+        "studyType": "human_observational",
+        "studyLabel": "Five-patient case series",
+        "model": "5 patients with mitochondrial myopathy and measured complex I deficiency",
+        "exposure": "Riboflavin treatment; dose and duration are not reported in the PubMed abstract.",
+        "limitations": "Very small uncontrolled case series in a specific diagnosed deficiency, with poor correlation between biochemical normalization and clinical improvement.",
+        "pmid": 8229067,
+        "title": "Treatment of complex I deficiency with riboflavin."
+      }
+    ]
+  },
+  {
+    "name": "Magnesium chloride",
+    "aliases": ["magnesium chloride", "mgcl2"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "magnesium-chloride-40077784",
+        "direction": "adverse",
+        "scopeLabel": "MgCl2 in Mg-replete exercisers",
+        "summary": "Nine days of magnesium chloride modestly reduced fatty-acid-supported complex II respiration, maximal oxygen uptake, and sprint power in regular exercisers.",
+        "studyType": "human_trial",
+        "studyLabel": "Small crossover RCT",
+        "model": "15 magnesium-replete men and women who exercised regularly",
+        "exposure": "300 mg magnesium chloride twice daily for 9 days.",
+        "limitations": "Small short study in magnesium-replete exercisers; it does not establish harm from dietary magnesium, correction of deficiency, longer use, or other supplemental forms.",
+        "pmid": 40077784,
+        "title": "Short-Term Magnesium Supplementation Has Modest Detrimental Effects on Cycle Ergometer Exercise Performance and Skeletal Muscle Mitochondria and Negligible Effects on the Gut Microbiota: A Randomized Crossover Clinical Trial."
+      }
+    ]
+  },
+  {
+    "name": "Acetaminophen",
+    "aliases": ["acetaminophen", "paracetamol", "tylenol", "panadol"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "acetaminophen-24923598",
+        "direction": "adverse",
+        "scopeLabel": "Overdose only",
+        "summary": "In acetaminophen-induced acute liver failure, circulating mitochondrial-DNA and glutamate-dehydrogenase damage markers were higher in nonsurvivors than survivors.",
+        "studyType": "human_observational",
+        "studyLabel": "Human overdose cohort",
+        "model": "69 patients with acetaminophen-induced acute liver failure: 34 survivors and 35 nonsurvivors",
+        "exposure": "Acetaminophen overdose causing acute liver failure.",
+        "limitations": "This is severe-overdose evidence only. It does not show mitochondrial injury from labeled therapeutic dosing and must not be presented as a routine-use warning.",
+        "pmid": 24923598,
+        "title": "Serum mitochondrial biomarkers and damage-associated molecular patterns are higher in acetaminophen overdose patients with poor outcome."
+      }
+    ]
+  },
+  {
+    "name": "Valproate",
+    "aliases": ["valproate", "valproic acid", "sodium valproate", "divalproex", "depakote", "depakene", "epilim"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "valproate-32623605",
+        "direction": "adverse",
+        "summary": "Prolonged valproic-acid exposure reduced basal and maximal oxygen-consumption rates in primary human hepatocytes; a 3-hour exposure did not.",
+        "studyType": "human_cells",
+        "studyLabel": "Primary human liver cells",
+        "model": "Primary human hepatocytes with short and prolonged valproic-acid exposure",
+        "exposure": "Experimental exposure for 3 to 72 hours; the abstract does not establish equivalence to an individual's serum concentration.",
+        "limitations": "A human-cell mechanism relevant to liver toxicity, not a clinical incidence estimate or proof of mitochondrial injury at a prescribed dose.",
+        "pmid": 32623605,
+        "title": "Valproic acid promotes mitochondrial dysfunction in primary human hepatocytes in vitro; impact of C/EBPalpha-controlled gene expression."
+      }
+    ]
+  },
+  {
+    "name": "Propofol",
+    "aliases": ["propofol", "diprivan"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "propofol-31584947",
+        "direction": "adverse",
+        "scopeLabel": "Anesthesia/infusion exposure",
+        "summary": "Propofol directly inhibited fatty-acid oxidation and electron-transfer flux in human skeletal- and cardiac-muscle homogenates at concentrations achieved during anesthesia.",
+        "studyType": "human_cells",
+        "studyLabel": "Human tissue / ex vivo",
+        "model": "Skeletal muscle from 11 hip-surgery patients and myocardium from 10 organ donors, with rat tissue comparison",
+        "exposure": "Acute ex-vivo propofol exposure from 2.5 to 100 micrograms/mL.",
+        "limitations": "Tissue-homogenate mechanism, not a study of routine anesthesia outcomes or the incidence of propofol infusion syndrome.",
+        "pmid": 31584947,
+        "title": "Kinetic characteristics of propofol-induced inhibition of electron-transfer chain and fatty acid oxidation in human and rodent skeletal and cardiac muscles."
+      }
+    ]
+  },
+  {
+    "name": "Zidovudine",
+    "aliases": ["zidovudine", "azt", "retrovir"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "zidovudine-8438050",
+        "direction": "adverse",
+        "scopeLabel": "Historic high-dose regimen",
+        "summary": "In a prospective AIDS cohort, chronic zidovudine was associated with proximal myopathy and grossly enlarged muscle mitochondria that improved substantially after withdrawal.",
+        "studyType": "human_observational",
+        "studyLabel": "Prospective human cohort",
+        "model": "118 adults with AIDS followed for 1 year; 88 received zidovudine",
+        "exposure": "1,000-1,200 mg/day; myopathy occurred only after more than 270 days in this cohort.",
+        "limitations": "Early-1990s high-dose regimen in people with AIDS; it does not estimate risk for current lower-dose combination therapy.",
+        "pmid": 8438050,
+        "title": "Mitochondrial myopathy associated with chronic zidovudine therapy in AIDS."
+      }
+    ]
+  },
+  {
+    "name": "Gentamicin",
+    "aliases": ["gentamicin", "gentamycin", "garamycin"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "gentamicin-41496330",
+        "direction": "adverse",
+        "scopeLabel": "Inner-ear model",
+        "summary": "Clinical gentamicin caused more mitochondria-dependent apoptosis than the C2b subtype in human iPSC-derived otic progenitor cells, with corresponding hearing-loss differences in mice.",
+        "studyType": "translational_preclinical",
+        "studyLabel": "Human cells + animal",
+        "model": "Human iPSC-derived otic progenitor cells and mouse auditory-function models",
+        "exposure": "Experimental exposure to clinical gentamicin mixture or purified gentamicin C2b.",
+        "limitations": "A comparative formulation study in cells and mice; it does not quantify hearing-loss risk or mitochondrial injury in treated patients.",
+        "pmid": 41496330,
+        "title": "Establishment of a human inner ear model reveals that gentamicin C2b is substantially less ototoxic than clinical gentamicin."
+      }
+    ]
+  },
+  {
+    "name": "Ciprofloxacin",
+    "aliases": ["ciprofloxacin", "cipro", "ciloxan"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "ciprofloxacin-30169847",
+        "direction": "adverse",
+        "summary": "Ciprofloxacin inhibited mitochondrial topoisomerase II beta in cultured human cells, causing positively supercoiled mtDNA accumulation, impaired mitochondrial transcription and replication initiation, and mtDNA depletion.",
+        "studyType": "human_cells",
+        "studyLabel": "Human cell study",
+        "model": "Cultured human cells exposed to ciprofloxacin alongside Top2beta-deficient models",
+        "exposure": "Experimental in-vitro cell-culture exposures.",
+        "limitations": "A cell-culture mechanistic study; it does not quantify the clinical incidence or personal risk of adverse events at a prescribed oral dose.",
+        "pmid": 30169847,
+        "title": "Ciprofloxacin impairs mitochondrial DNA replication initiation through inhibition of Topoisomerase 2."
+      }
+    ]
+  },
+  {
+    "name": "Tenofovir",
+    "aliases": ["tenofovir", "tenofovir disoproxil", "tenofovir disoproxil fumarate", "viread", "truvada"],
+    "excludeAliases": ["tenofovir alafenamide"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "tenofovir-20811330",
+        "direction": "adverse",
+        "scopeLabel": "Nephrotoxicity biopsy cases",
+        "summary": "Kidney biopsies from 13 patients who developed tenofovir nephrotoxicity showed proximal tubular acute tubular necrosis with giant, enlarged, and dysmorphic mitochondria; renal function improved after withdrawal.",
+        "studyType": "human_observational",
+        "studyLabel": "Human biopsy series",
+        "model": "13 patients with biopsy-confirmed tenofovir nephrotoxicity",
+        "exposure": "Prescribed tenofovir disoproxil therapy; mean duration 19.6 months before biopsy.",
+        "limitations": "Selected patients who developed kidney injury on tenofovir disoproxil; it does not estimate incidence or generalize to tenofovir alafenamide.",
+        "pmid": 20811330,
+        "title": "Tenofovir nephrotoxicity: acute tubular necrosis with distinctive clinical, pathological, and mitochondrial abnormalities."
+      }
+    ]
+  },
+  {
+    "name": "Efavirenz",
+    "aliases": ["efavirenz", "sustiva", "stocrin"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "efavirenz-20564379",
+        "direction": "adverse",
+        "summary": "Clinically relevant concentrations of efavirenz rapidly inhibited mitochondrial complex I, lowered oxygen consumption and ATP levels, raised ROS, and increased intracellular lipid content in human hepatic cells.",
+        "studyType": "human_cells",
+        "studyLabel": "Human liver cells",
+        "model": "Human hepatic cells and isolated mitochondria exposed to efavirenz",
+        "exposure": "Acute in-vitro exposure at concentrations spanning clinically reported plasma levels.",
+        "limitations": "A cellular hepatotoxicity mechanism; it does not quantify clinical liver-injury risk or mitochondrial effects in an individual patient.",
+        "pmid": 20564379,
+        "title": "Inhibition of mitochondrial function by efavirenz increases lipid content in hepatic cells."
+      }
+    ]
+  },
+  {
+    "name": "Diclofenac",
+    "aliases": ["diclofenac", "voltaren", "cataflam"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "diclofenac-11870366",
+        "direction": "adverse",
+        "scopeLabel": "Preclinical liver model",
+        "summary": "Diclofenac triggered mitochondrial permeability-transition-pore opening, swelling, membrane depolarization, and hepatocyte injury in rat liver mitochondria and hepatocytes.",
+        "studyType": "isolated_mitochondria",
+        "studyLabel": "Animal liver cells + mitochondria",
+        "model": "Isolated rat liver mitochondria and cultured rat hepatocytes",
+        "exposure": "Direct experimental in-vitro exposures relevant to idiosyncratic liver-injury modeling.",
+        "limitations": "A rat liver-toxicity mechanism, not evidence of clinical mitochondrial harm from routine short-term therapeutic diclofenac use.",
+        "pmid": 11870366,
+        "title": "Role of mitochondrial permeability transition in diclofenac-induced hepatocyte injury in rats."
+      }
+    ]
+  },
+  {
+    "name": "Pioglitazone",
+    "aliases": ["pioglitazone", "actos"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "pioglitazone-15855325",
+        "direction": "mechanism",
+        "scopeLabel": "Type 2 diabetes adipose",
+        "summary": "In a 12-week randomized trial in adults with type 2 diabetes, pioglitazone increased subcutaneous adipose mitochondrial DNA copy number and expression of PGC-1alpha, TFAM, and fatty-acid oxidation genes.",
+        "studyType": "human_trial",
+        "studyLabel": "Human RCT",
+        "model": "48 adults with type 2 diabetes randomized to pioglitazone (n=24) or placebo (n=24) for 12 weeks",
+        "exposure": "45 mg pioglitazone daily for 12 weeks.",
+        "limitations": "Evaluated subcutaneous adipose tissue in type 2 diabetes; it describes a tissue-specific drug mechanism rather than whole-body mitochondrial function or general health benefit.",
+        "pmid": 15855325,
+        "title": "Pioglitazone induces mitochondrial biogenesis in human subcutaneous adipose tissue in vivo."
+      }
+    ]
+  },
+  {
+    "name": "Cyclosporine",
+    "aliases": ["cyclosporine", "ciclosporin", "cyclosporin", "sandimmune", "neoral"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "cyclosporine-18663163",
+        "direction": "mechanism",
+        "scopeLabel": "Acute IV STEMI pilot only",
+        "summary": "In a pilot randomized trial of acute ST-elevation myocardial infarction, a single intravenous cyclosporine bolus immediately before reperfusion—targeting mitochondrial permeability-transition-pore opening—reduced measured infarct size.",
+        "studyType": "human_trial",
+        "studyLabel": "Pilot human RCT",
+        "model": "58 adults with acute ST-elevation myocardial infarction undergoing percutaneous coronary intervention",
+        "exposure": "Single intravenous bolus of 2.5 mg/kg cyclosporine immediately prior to reperfusion.",
+        "limitations": "Small acute intravenous pilot study; later larger trials did not confirm clinical outcome benefit, and this does not reflect chronic oral immunosuppressive therapy.",
+        "pmid": 18663163,
+        "title": "Effect of cyclosporine on reperfusion injury in acute myocardial infarction."
+      }
+    ]
+  },
+  {
+    "name": "Dietary nitrate",
+    "aliases": ["dietary nitrate", "sodium nitrate", "potassium nitrate", "beetroot juice", "beetroot extract", "beet root juice", "beet root extract"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "dietary-nitrate-21284982",
+        "direction": "beneficial",
+        "scopeLabel": "Short-term inorganic nitrate",
+        "summary": "Three days of dietary inorganic nitrate reduced skeletal-muscle mitochondrial proton leak, lowered ANT expression, and improved oxidative-phosphorylation efficiency (P/O ratio) in healthy volunteers.",
+        "studyType": "human_trial",
+        "studyLabel": "Human crossover RCT",
+        "model": "14 healthy adults completing double-blind randomized crossover nitrate and placebo periods",
+        "exposure": "0.1 mmol/kg/day sodium nitrate for 3 days.",
+        "limitations": "Small 3-day crossover study using sodium nitrate in healthy adults; long-term clinical outcomes and equivalence to commercial beetroot products vary by nitrate content.",
+        "pmid": 21284982,
+        "title": "Dietary inorganic nitrate improves mitochondrial efficiency in humans."
+      }
+    ]
+  },
+  {
+    "name": "Niacin",
+    "aliases": ["niacin", "nicotinic acid", "vitamin b3"],
+    "excludeAliases": ["niacinamide", "nicotinamide", "inositol hexanicotinate", "no flush niacin"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "niacin-32553177",
+        "direction": "beneficial",
+        "scopeLabel": "Mitochondrial myopathy",
+        "summary": "Escalating high-dose niacin restored muscle NAD+ levels and improved mitochondrial biogenesis and muscle performance in patients with adult-onset mitochondrial myopathy.",
+        "studyType": "human_trial",
+        "studyLabel": "Open-label human trial",
+        "model": "Patients with adult-onset mitochondrial myopathy treated for 10 months alongside matched healthy controls treated for 4 months",
+        "exposure": "Escalating nicotinic acid up to 750–1,000 mg/day under clinical monitoring.",
+        "limitations": "Small uncontrolled disease-specific study using high-dose nicotinic acid (not niacinamide), with mild anemia noted in some participants requiring medical monitoring.",
+        "pmid": 32553177,
+        "title": "Niacin Cures Systemic NAD+ Deficiency and Improves Muscle Performance in Adult-Onset Mitochondrial Myopathy."
+      }
+    ]
+  },
+  {
+    "name": "Nicotinamide mononucleotide",
+    "aliases": ["nicotinamide mononucleotide", "nmn", "beta nicotinamide mononucleotide"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "nmn-33888596",
+        "direction": "null",
+        "scopeLabel": "Prediabetic women",
+        "summary": "In a 10-week randomized trial, nicotinamide mononucleotide improved skeletal-muscle insulin sensitivity, but did not change skeletal-muscle mitochondrial oxidative capacity.",
+        "studyType": "human_trial",
+        "studyLabel": "Human RCT",
+        "model": "25 overweight or obese postmenopausal women with prediabetes randomized to NMN or placebo",
+        "exposure": "250 mg oral nicotinamide mononucleotide daily for 10 weeks.",
+        "limitations": "Small, specific female cohort at 250 mg/day; this null mitochondrial-respiration finding does not exclude effects at other doses, durations, or tissues.",
+        "pmid": 33888596,
+        "title": "Nicotinamide mononucleotide increases muscle insulin sensitivity in prediabetic women."
+      }
+    ]
+  },
+  {
+    "name": "Vitamin D3",
+    "aliases": ["vitamin d3", "vitamin d 3", "cholecalciferol", "vitamin d"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "vitamin-d3-23393184",
+        "direction": "beneficial",
+        "scopeLabel": "Severe deficiency only",
+        "summary": "Correcting severe vitamin D deficiency with cholecalciferol shortened skeletal-muscle phosphocreatine recovery half-time on 31P-MRS, indicating improved maximal mitochondrial oxidative phosphorylation.",
+        "studyType": "human_intervention_mechanistic",
+        "studyLabel": "Human 31P-MRS study",
+        "model": "12 symptomatic adults with severe vitamin D deficiency assessed before and after repletion",
+        "exposure": "Oral cholecalciferol repletion over 10 to 12 weeks.",
+        "limitations": "Small uncontrolled study restricted to severely deficient adults; it does not show mitochondrial benefit from extra vitamin D in people who are already vitamin D replete.",
+        "pmid": 23393184,
+        "title": "Improving the vitamin D status of vitamin D deficient adults is associated with improved mitochondrial oxidative function in skeletal muscle."
+      }
+    ]
+  },
+  {
+    "name": "Intravenous iron",
+    "aliases": ["iron isomaltoside", "ferric derisomaltose", "intravenous iron", "iv iron"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "iv-iron-30776909",
+        "direction": "beneficial",
+        "scopeLabel": "IV iron in iron-deficient HF",
+        "summary": "A single intravenous iron isomaltoside infusion shortened skeletal-muscle phosphocreatine recovery half-time on 31P-MRS at 2 weeks in patients with chronic heart failure and iron deficiency.",
+        "studyType": "human_trial",
+        "studyLabel": "Human RCT",
+        "model": "40 patients with chronic heart failure and iron deficiency randomized to IV iron isomaltoside or saline placebo",
+        "exposure": "Single total-dose intravenous infusion of iron isomaltoside.",
+        "limitations": "Restricted to intravenous iron repletion in iron-deficient heart failure; it does not apply to oral iron supplements or iron-replete individuals.",
+        "pmid": 30776909,
+        "title": "Effect of Iron Isomaltoside on Skeletal Muscle Energetics in Patients With Chronic Heart Failure and Iron Deficiency: The FERRIC-HF II Randomized Mechanistic Trial."
+      }
+    ]
+  },
+  {
+    "name": "Vitamin C + E",
+    "aliases": ["vitamin c and e", "vitamins c and e", "vitamin c + e", "vitamins c + e"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "vitamin-c-e-24492839",
+        "direction": "adverse",
+        "scopeLabel": "High-dose C+E in endurance training",
+        "summary": "Eleven weeks of high-dose vitamin C plus vitamin E blunted endurance-training increases in skeletal-muscle mitochondrial biogenesis markers compared with placebo, although VO2peak changes did not differ significantly.",
+        "studyType": "human_trial",
+        "studyLabel": "Human RCT",
+        "model": "54 healthy young adults randomized to vitamins C and E or placebo during 11 weeks of endurance training",
+        "exposure": "1,000 mg vitamin C plus 235 mg vitamin E daily for 11 weeks alongside endurance training.",
+        "limitations": "Applies specifically to high-dose combined vitamin C and E during endurance training; it does not establish harm from dietary intake, lower doses, or non-exercising use.",
+        "pmid": 24492839,
+        "title": "Vitamin C and E supplementation hampers cellular adaptation to endurance training in humans: a double-blind, randomised, controlled trial."
+      }
+    ]
+  },
+  {
+    "name": "Methylene blue",
+    "aliases": ["methylene blue", "methylthioninium chloride"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "methylene-blue-17928358",
+        "direction": "beneficial",
+        "scopeLabel": "Nanomolar concentration in human fibroblasts",
+        "summary": "Nanomolar methylene blue increased cytochrome c oxidase (complex IV) activity, heme synthesis, and mitochondrial oxygen consumption while delaying replicative senescence in cultured primary human fibroblasts.",
+        "studyType": "human_cells",
+        "studyLabel": "Human cells / ex vivo",
+        "model": "Primary human fetal lung fibroblasts (IMR90) in culture",
+        "exposure": "10–100 nM methylene blue in cell culture media.",
+        "limitations": "In-vitro human cell-culture study; it does not establish clinical benefit, dosing, or safety in people (note: methylene blue is a potent MAOI with serious serotonergic drug interactions).",
+        "pmid": 17928358,
+        "title": "Methylene blue delays cellular senescence and enhances key mitochondrial biochemical pathways."
+      }
+    ]
+  },
+  {
+    "name": "Melatonin",
+    "aliases": ["melatonin", "n-acetyl-5-methoxytryptamine"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "melatonin-11854034",
+        "direction": "beneficial",
+        "scopeLabel": "Isolated brain and liver mitochondria",
+        "summary": "Nanomolar melatonin increased respiratory-chain complex I and IV activity, stimulated oxidative phosphorylation, and increased ATP production in rat brain and liver mitochondria.",
+        "studyType": "isolated_mitochondria",
+        "studyLabel": "Isolated animal mitochondria",
+        "model": "Mitochondria isolated from rat brain and liver",
+        "exposure": "1–100 nM melatonin applied to isolated mitochondrial preparations.",
+        "limitations": "Preclinical isolated-mitochondria mechanism study; it does not prove oral melatonin supplementation enhances mitochondrial ATP synthesis in humans.",
+        "pmid": 11854034,
+        "title": "Melatonin increases the activity of the oxidative phosphorylation enzymes and the production of ATP in rat brain and liver mitochondria."
+      }
+    ]
+  },
+  {
+    "name": "Alpha-lipoic acid",
+    "aliases": ["alpha-lipoic acid", "alpha lipoic acid", "r-lipoic acid", "r-ala", "thioctic acid"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "alpha-lipoic-acid-21108628",
+        "direction": "beneficial",
+        "scopeLabel": "Adipocyte mitochondrial biogenesis",
+        "summary": "Lipoic acid and lipoamide stimulated mitochondrial biogenesis, increased mitochondrial DNA and respiratory-complex expression, and raised oxygen consumption in 3T3-L1 adipocytes via eNOS-cGMP-PKG signaling.",
+        "studyType": "isolated_tissue",
+        "studyLabel": "Preclinical cells",
+        "model": "Differentiated murine 3T3-L1 adipocytes in culture",
+        "exposure": "Direct in-vitro lipoic acid / lipoamide incubation in cultured adipocytes.",
+        "limitations": "Preclinical cell-culture mechanism study; it does not establish clinical mitochondrial biogenesis or fat-loss effects at oral human supplement doses.",
+        "pmid": 21108628,
+        "title": "Lipoamide or lipoic acid stimulates mitochondrial biogenesis in 3T3-L1 adipocytes via the endothelial NO synthase-cGMP-protein kinase G signalling pathway."
+      }
+    ]
+  },
+  {
+    "name": "Quercetin",
+    "aliases": ["quercetin", "quercetin dihydrate", "quercetin phytosome"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "quercetin-19927026",
+        "direction": "mixed",
+        "scopeLabel": "Untrained men (2 weeks)",
+        "summary": "Two weeks of 1,000 mg/day quercetin produced a small improvement in 12-minute treadmill performance in untrained men, while skeletal-muscle mitochondrial biogenesis mRNA markers and mtDNA copy number showed only modest non-significant shifts versus placebo.",
+        "studyType": "human_trial",
+        "studyLabel": "Human RCT",
+        "model": "26 untrained young adult males in a randomized double-blind placebo-controlled crossover trial",
+        "exposure": "1,000 mg/day oral quercetin for 2 weeks.",
+        "limitations": "Short 2-week duration in untrained young men; skeletal-muscle mitochondrial biogenesis endpoints did not reach statistical significance.",
+        "pmid": 19927026,
+        "title": "Quercetin's influence on exercise performance and muscle mitochondrial biogenesis."
+      }
+    ]
+  },
+  {
+    "name": "Ibuprofen",
+    "aliases": ["ibuprofen", "advil", "motrin", "nurofen"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "ibuprofen-10643865",
+        "direction": "adverse",
+        "scopeLabel": "Isolated rat liver mitochondria",
+        "summary": "Ibuprofen induced inner-membrane permeability transition, collapsed mitochondrial membrane potential, and caused matrix swelling in isolated rat liver mitochondria in the presence of calcium and phosphate.",
+        "studyType": "isolated_mitochondria",
+        "studyLabel": "Isolated animal mitochondria",
+        "model": "Mitochondria isolated from rat liver",
+        "exposure": "Direct in-vitro ibuprofen incubation without whole-body pharmacokinetics.",
+        "limitations": "Isolated animal-mitochondria mechanism study; it does not quantify mitochondrial risk at routine short-term human analgesic doses.",
+        "pmid": 10643865,
+        "title": "Ibuprofen-induced liver mitochondrial permeability transition."
+      }
+    ]
+  },
+  {
+    "name": "Fluoxetine",
+    "aliases": ["fluoxetine", "prozac", "sarafem"],
+    "category": "medication",
+    "evidence": [
+      {
+        "id": "fluoxetine-10544958",
+        "direction": "adverse",
+        "scopeLabel": "Isolated rat brain mitochondria",
+        "summary": "Fluoxetine interacted with the inner mitochondrial membrane lipid bilayer in isolated rat brain mitochondria, inhibiting electron transport chain activity and F1F0-ATPase-coupled oxidative phosphorylation.",
+        "studyType": "isolated_mitochondria",
+        "studyLabel": "Isolated animal mitochondria",
+        "model": "Mitochondria isolated from rat brain",
+        "exposure": "Direct in-vitro fluoxetine exposure on isolated rat brain mitochondria.",
+        "limitations": "Preclinical in-vitro mechanism study; it does not prove clinical mitochondrial injury or outweigh prescribed psychiatric indications.",
+        "pmid": 10544958,
+        "title": "Fluoxetine interacts with the lipid bilayer of the inner membrane in isolated rat brain mitochondria, inhibiting electron transport and F1F0-ATPase activity."
+      }
+    ]
+  },
+  {
+    "name": "Glyphosate",
+    "aliases": ["glyphosate", "roundup"],
+    "category": "supplement",
+    "evidence": [
+      {
+        "id": "glyphosate-16263381",
+        "direction": "adverse",
+        "scopeLabel": "Formulated Roundup vs technical glyphosate",
+        "summary": "In isolated rat liver mitochondria, the formulated glyphosate herbicide Roundup depressed state 3 respiration, uncoupled oxidative phosphorylation, and inhibited succinate dehydrogenase and complex III, whereas isolated technical glyphosate alone showed much weaker acute effects.",
+        "studyType": "isolated_mitochondria",
+        "studyLabel": "Isolated animal mitochondria",
+        "model": "Mitochondria isolated from rat liver",
+        "exposure": "Direct in-vitro exposure to Roundup formulation and technical glyphosate.",
+        "limitations": "Isolated animal-mitochondria toxicology study showing formulation-dependent effects; it does not directly measure dietary human tissue concentrations.",
+        "pmid": 16263381,
+        "title": "Comparative effects of the Roundup and glyphosate on mitochondrial oxidative phosphorylation."
+      }
+    ]
+  }
+]
